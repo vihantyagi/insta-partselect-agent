@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     debug: bool = False
 
     # DeepSeek LLM
-    deepseek_api_key: str = Field(default="sk-cf13c516627b49809f1ee3ae6710c74f", description="DeepSeek API key")
+    deepseek_api_key: str = Field(default="", description="DeepSeek API key")
 
     # Qdrant Vector Database
     qdrant_url: str = Field(default="http://localhost:6333", description="Qdrant server URL")
